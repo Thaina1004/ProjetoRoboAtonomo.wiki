@@ -1,16 +1,25 @@
 #include <ESP8266WiFi.h> // Importa a Biblioteca ESP8266WiFi
+
 #include <PubSubClient.h> // Importa a Biblioteca PubSubClient
-#include <Ultrasonic.h> // importa sensor
+
+#include <Ultrasonic.h> // importa senso
+
 
 //defines de id mqtt e tópicos para publicação e subscribe
+
 #define TOPICO_SUBSCRIBE "liga_desliga_motores"     //tópico MQTT de escuta
+
 #define TOPICO_PUBLISH   "estado_motores"    //tópico MQTT de envio de informações para Broker
+
 #define ID_MQTT  "RoboIot01"     //id mqtt (para identificação de sessão)
 
 
 //defines - mapeamento de pinos do NodeMCU
+
 #define D0    16
+
 #define D1    5
+
 #define D2    4
 #define D3    0
 #define D4    2
